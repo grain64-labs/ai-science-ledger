@@ -1,0 +1,12 @@
+{
+  "name": "ai-science-ledger",
+  "version": "1.0.0",
+  "description": "A signed ledger of AI-for-science claims, re-checked after the announcement: the data and a zero-dependency CLI.",
+  "type": "module",
+  "bin": { "ledger": "bin/ledger.mjs" },
+  "files": ["bin", "src", "data", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "Apache-2.0",
+  "homepage": "https://seconddev.grain64.com"
+}
